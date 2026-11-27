@@ -73,5 +73,8 @@
     "build": "webpack --mode production",
     "postbuild": "tsc -p ./tsconfig.types.json",
     "preversion": "npm run build; if [ -n \"$(git status src/ckeditor.js build/ --porcelain)\" ]; then git add -u src/ckeditor.js build/ && git commit -m 'Internal: Build.'; fi"
+  },
+  "overrides": {
+    "lodash-es": "^4.18.1"
   }
 }
